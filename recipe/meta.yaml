@@ -3,7 +3,7 @@
 
 package:
   name: r-gginnards
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 96036b7167460a0e4b01904bfbcdf1f901f85de85062d0de5764b586f3c8d8f0
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
